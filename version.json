@@ -2,6 +2,7 @@
   "version": "3.3.0",
   "download_url": "https://github.com/mzdrphpphp-commits/albaseet-pro-suite-updates/releases/download/v3.3.0/AlBaseetProSuite.dll",
   "sha256": "c05ef46ff25cf8f14b15a7ee21f5dcedf945594ef61cc33c7b484e9429379ec5",
-  "changelog": "• اضافه مكتبات جديده لغرف النوم والشاشات,
+  "changelog": "  "notes": "إضافة الأداة التاسعة: استوديو غرف النوم الواقعي 3D (20 توزيعة جاهزة + 12 ثيم خامات + محرك ريندر داخلي + سحب مباشر لملفات 3DS إلى KitchenDraw) مع تحديث الواجهة الرئيسية والشريط العائم."
+}
   "mandatory": false,
   "release_date": "2026-12-20"
