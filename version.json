@@ -1,7 +1,7 @@
 {
   "version": "2.8.0",
   "download_url": "https://github.com/mzdrphpphp-commits/albaseet-pro-suite-updates/releases/download/v2.8.0/AlBaseetProSuite.dll",
-  "sha256": "D90215AE0A2A2F2E7C5F5ACF490F289AB14776A0AEC693F7FE5E27EB1F313AB2",
+  "sha256": "884c2bfb2003fa2dd5804984cee5a1754d9154572f57461815539fbbdcd74ac1",
   "changelog": "• التقاط صور 3D حقيقية عالية الدقة مباشرة من KitchenDraw (حتى 4 زوايا) وإدراجها في الشوب دروينج وملف PDF\n• إضافة مساقط 3D أيزومترية بالألوان مع 4 أنساق ألوان للمطبخ\n• وضع بطاقة الشوب دروينج والمصمم الأوتوماتيكي بجوار بعضهما في الصف العلوي للشاشة الرئيسية\n• تفعيل نظام التحديث التلقائي المباشر عبر GitHub Releases",
   "mandatory": false,
   "release_date": "2026-12-19"
