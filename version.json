@@ -1,7 +1,7 @@
 {
   "version": "3.3.0",
   "download_url": "https://github.com/mzdrphpphp-commits/albaseet-pro-suite-updates/releases/download/v3.3.0/AlBaseetProSuite.dll",
-  "sha256": "ad81c75aec74290ba279832e67a24ae98c080330857a1f23b85fae42a172d13e",
-  "changelog": "• إضافة أداة جديدة: استوديو مكتبات التلفزيون 3D الواقعي (18 توزيعة جاهزة × 10 ثيمات خامات × محرك ريندر واقعي مدمج + سحب مباشر 3DS/OBJ إلى KitchenDraw)\n• يشمل أداة الرسم والكتابة على المساقط بالمقاسات والرموز الهندسية\n• يشمل المدقق الهندسي الذكي، هوية المعرض والشعار في الـ PDF، وحاسبة الليد بروفايل والترانس",
+  "sha256": "c05ef46ff25cf8f14b15a7ee21f5dcedf945594ef61cc33c7b484e9429379ec5",
+  "changelog": "• اضافه مكتبات جديده لغرف النوم والشاشات,
   "mandatory": false,
-  "release_date": "2026-12-19"
+  "release_date": "2026-12-20"
