@@ -1,7 +1,7 @@
 {
-  "version": "3.5.1",
-  "download_url": "https://github.com/mzdrphpphp-commits/albaseet-pro-suite-updates/releases/download/v3.5.1/AlBaseetProSuite.dll",
-  "sha256": "aaf01e008fe41cb87605fb9366139f0d00f4a1a722d088278a10a1c9cb596e0f",
+  "version": "3.5.4",
+  "download_url": "https://github.com/mzdrphpphp-commits/albaseet-pro-suite-updates/releases/download/v3.5.4/AlBaseetProSuite.dll",
+  "sha256": "73c7e600f6e8cd85637d9511e8f8f4f8b9bc3cd2ad994b93a1b53f0da17bce26",
   "changelog": "• نحديث عملاق + عالية الدقة بدون أي رموز مكسورة\n• تسريع شامل للأداء وتخفيف استهلاك المعالج: كاش فوري لمعاينة لوحات الشوب دروينج، وتسريع محرك الرسم على المساقط (60 FPS) باستخدام Format32bppPArgb، وتفعيل DoubleBuffered لتصفح سلس وخفيف داخل KitchenDraw\n• يشمل استوديو مكتبات التلفزيون 3D الواقعي وجميع الأدوات الثمانية المدمجة",
 }
   "mandatory": false,
