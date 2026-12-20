@@ -1,7 +1,7 @@
 {
-  "version": "4.0.0",
-  "download_url": "https://github.com/mzdrphpphp-commits/albaseet-pro-suite-updates/releases/download/v4.0.0/AlBaseetProSuite.dll",
-  "sha256": "d351016398e7deb65f5ee28520802ed05c8d31d4ce7e3e2f7f9e4ce660e7ae60",
+  "version": "4.1.1",
+  "download_url": "https://github.com/mzdrphpphp-commits/albaseet-pro-suite-updates/releases/download/v4.1.1/AlBaseetProSuite.dll",
+  "sha256": "48dfe74937e806b8fad15bfa63602e7097a7c8a6d0bbae70415cb66db769598e",
   "changelog": "• \n•  (60 FPS)  تحديث عملاق سيتم بشكل دوري عمل تحديثات مجانية شركة البسيط للبرمجيات م. محمد عبد العزيز  \n• ",
 }
   "mandatory": false,
