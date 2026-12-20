@@ -1,7 +1,7 @@
 {
   "version": "3.3.0",
   "download_url": "https://github.com/mzdrphpphp-commits/albaseet-pro-suite-updates/releases/download/v3.5.1/AlBaseetProSuite.dll",
-  "sha256": "c05ef46ff25cf8f14b15a7ee21f5dcedf945594ef61cc33c7b484e9429379ec5",
+  "sha256": "aaf01e008fe41cb87605fb9366139f0d00f4a1a722d088278a10a1c9cb596e0f",
   "changelog": "• استبدال جميع أيقونات الأزرار والأدوات والقوائم في شاشة الشوب دروينج ومحرر الرسم على المساقط والواجهة الرئيسية بأيقونات فيكتور GDI+ عالية الدقة بدون أي رموز مكسورة\n• تسريع شامل للأداء وتخفيف استهلاك المعالج: كاش فوري لمعاينة لوحات الشوب دروينج، وتسريع محرك الرسم على المساقط (60 FPS) باستخدام Format32bppPArgb، وتفعيل DoubleBuffered لتصفح سلس وخفيف داخل KitchenDraw\n• يشمل استوديو مكتبات التلفزيون 3D الواقعي وجميع الأدوات الثمانية المدمجة",
 }
   "mandatory": false,
