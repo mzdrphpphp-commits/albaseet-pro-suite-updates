@@ -1,8 +1,8 @@
 {
-  "version": "6.0.0",
-  "download_url": "https://github.com/mzdrphpphp-commits/albaseet-pro-suite-updates/releases/download/v6.0.0/AlBaseetProSuite.dll",
-  "sha256": "ad42353b60a3e46f4b2a53c4f0a7ca4e847fd3f65e50300bb6032121cebfc450",
-  "changelog": "• \n•  (60 FPS)  سيتم بشكل دوري عمل تحديثات مجانية شركة البسيط للبرمجيات م. محمد عبد العزيز  \n• ",
+  "version": "6.0.1",
+  "download_url": "https://github.com/mzdrphpphp-commits/albaseet-pro-suite-updates/releases/download/v6.0.1/AlBaseetProSuite.dll",
+  "sha256": "d46f9f21c5b3365a3c1020f244197c4bfc73388c94471a425c706a0407c5a853",
+  "changelog": "• \n•  (60 FPS)  سيتم بشكل دوري عمل تحديثات مجانية شركة البسيط للبرمجيات م. محمد عبد العزيز  تحديث مكتبة الدريسنج وتطوير واصلاح اخطاء في المكتبات   \n• ",
 }
   "mandatory": false,
   "release_date": "2026-12-22"
