@@ -1,7 +1,7 @@
 {
-  "version": "9.0.0",
-  "download_url": "https://github.com/mzdrphpphp-commits/albaseet-pro-suite-updates/releases/download/v9.0.0/AlBaseetProSuite.dll",
-  "sha256": "c636f90e3e1440a17856a8331e8498cc78614c569404cea6d65598460a5de552",
+  "version": "9.1.1",
+  "download_url": "https://github.com/mzdrphpphp-commits/albaseet-pro-suite-updates/releases/download/v9.1.1/AlBaseetProSuite.dll",
+  "sha256": "d1a043b3853935310b54df696efe01b9c4b6c60dc4aa8d8cdbc77f6476156f4c",
   "changelog": "• \n•  (60 FPS)  سيتم بشكل دوري عمل تحديثات مجانية شركة البسيط للبرمجيات م. محمد عبد العزيز 0 تحديثات في اداه الدريسنج واضافه اداه للمطابخ واداه للديكور واداه لاكسسورات الديكور والمطابخ واداه للرسم العندسي     \n• ",
 }
   "mandatory": false,
