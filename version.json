@@ -2,7 +2,7 @@
   "version": "10.1.0",
   "download_url": "https://github.com/mzdrphpphp-commits/albaseet-pro-suite-updates/releases/download/v10.1.0/AlBaseetProSuite.dll",
   "sha256": "bff55f0c09d115eb005fc07a6ef9568a9dc43121f9897f26b3c6cfc76ec51342",
-  "package_zip_url": "https://github.com/mzdrphpphp-commits/albaseet-pro-suite-updates/releases/download/v10.1.0/AlBaseetProSuite_v10.1.zip",
+  "package_zip_url": "https://github.com/mzdrphpphp-commits/albaseet-pro-suite-updates/releases/download/v10.1.0/AlBaseetProSuite_v13.zip",
   "package_zip_sha256": "9aa7c9f6a009f8a43934c6f2d124e68893d0d2cdce44953562599f91e98c9a4d",
   "changelog": "• تحديث الأداة الرئيسية وتسريع الأداء والتحميل عند الطلب\n• دعم تحديث حزمة ملفات الـ DLL دفعة واحدة\n• تحسينات في إضافات الأسقف وتجاليد الحوائط — شركة البسيط للبرمجيات (م. محمد عبد العزيز)",
   "mandatory": false,
