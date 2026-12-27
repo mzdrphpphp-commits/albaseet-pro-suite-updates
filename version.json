@@ -1,8 +1,8 @@
 {
-  "version": "9.1.1",
-  "download_url": "https://github.com/mzdrphpphp-commits/albaseet-pro-suite-updates/releases/download/v9.1.1/AlBaseetProSuite.dll",
-  "sha256": "d1a043b3853935310b54df696efe01b9c4b6c60dc4aa8d8cdbc77f6476156f4c",
-  "changelog": "• \n•  (60 FPS)  سيتم بشكل دوري عمل تحديثات مجانية شركة البسيط للبرمجيات م. محمد عبد العزيز 0 تحديثات في اداه الدريسنج واضافه اداه للمطابخ واداه للديكور واداه لاكسسورات الديكور والمطابخ واداه للرسم العندسي     \n• ",
+  "version": "9.1.2",
+  "download_url": "https://github.com/mzdrphpphp-commits/albaseet-pro-suite-updates/releases/download/v9.1.2/AlBaseetProSuite.dll",
+  "sha256": "9723b21a2ad6aa7c979efe4dfca4ffe5df051098d9f72cbf284011a9f295f9ad",
+  "changelog": "• \n•  (60 FPS)  سيتم بشكل دوري عمل تحديثات مجانية شركة البسيط للبرمجيات م. محمد عبد العزيز 0 تحديثات في اضافه رسم الاسقف وتجاليد الحوائط وادوات كثيره تم تطويرها      \n• ",
 }
   "mandatory": false,
   "release_date": "2026-12-22"
