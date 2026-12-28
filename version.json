@@ -1,10 +1,10 @@
 {
-  "version": "11.1.1",
-  "download_url": "https://github.com/mzdrphpphp-commits/albaseet-pro-suite-updates/releases/download/v10.1.0/AlBaseetProSuite.dll",
-  "sha256": "bff55f0c09d115eb005fc07a6ef9568a9dc43121f9897f26b3c6cfc76ec51342",
-  "package_zip_url": "https://github.com/mzdrphpphp-commits/albaseet-pro-suite-updates/releases/download/v10.1.0/AlBaseetProSuite_v13.zip",
-  "package_zip_sha256": "9aa7c9f6a009f8a43934c6f2d124e68893d0d2cdce44953562599f91e98c9a4d",
+  "version": "12.0.0",
+  "download_url": "https://github.com/mzdrphpphp-commits/albaseet-pro-suite-updates/releases/download/v12.0.0/AlBaseetProSuite.dll",
+  "sha256": "34e89e83edcd366259529855dfadbb68c66fe05d834e28ba9a01e161dbac3d9f",
+  "package_zip_url": "https://github.com/mzdrphpphp-commits/albaseet-pro-suite-updates/releases/download/v12.0.0/AlBaseetProSuite12.zip",
+  "package_zip_sha256": "3be9a53d4a0a7d4ff928db0882f68bb8c7baa5ff1761d5c23d97a024eec9de29",
   "changelog": "• تحديث الأداة الرئيسية وتسريع الأداء والتحميل عند الطلب\n• دعم تحديث حزمة ملفات الـ DLL دفعة واحدة\n• تحسينات في إضافات الأسقف وتجاليد الحوائط — شركة البسيط للبرمجيات (م. محمد عبد العزيز)",
   "mandatory": false,
-  "release_date": "2026-12-27"
+  "release_date": "2026-12-28"
 }
