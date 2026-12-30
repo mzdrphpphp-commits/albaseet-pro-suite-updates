@@ -1,10 +1,10 @@
 {
   "version": "12.0.0",
-  "download_url": "https://github.com/mzdrphpphp-commits/albaseet-pro-suite-updates/releases/download/v12.0.0/AlBaseetProSuite.dll",
-  "sha256": "34e89e83edcd366259529855dfadbb68c66fe05d834e28ba9a01e161dbac3d9f",
-  "package_zip_url": "https://github.com/mzdrphpphp-commits/albaseet-pro-suite-updates/releases/download/v12.0.0/AlBaseetProSuite12.zip",
-  "package_zip_sha256": "3be9a53d4a0a7d4ff928db0882f68bb8c7baa5ff1761d5c23d97a024eec9de29",
-  "changelog": "• تحديث الأداة الرئيسية وتسريع الأداء والتحميل عند الطلب\n• دعم تحديث حزمة ملفات الـ DLL دفعة واحدة\n• تحسينات في إضافات الأسقف وتجاليد الحوائط — شركة البسيط للبرمجيات (م. محمد عبد العزيز)",
+  "download_url": "https://github.com/mzdrphpphp-commits/albaseet-pro-suite-updates/releases/download/v13.0.0/AlBaseetProSuite.dll",
+  "sha256": "0cc843709224ec9fa1a1b6ac0fd98a93ba98f76cba904a98d92f939d46938a41",
+  "package_zip_url": "",
+  "package_zip_sha256": "",
+  "changelog": "• \n• تسريع وتحديثات اضافية \n•  — شركة البسيط للبرمجيات (م. محمد عبد العزيز)",
   "mandatory": false,
   "release_date": "2026-12-28"
 }
